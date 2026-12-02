@@ -62,9 +62,9 @@ export const Route = createFileRoute("/projects/kavuri-forest-nest-immaguda")({
 
 const facts = [
   { big: "50", small: "Acres" },
-  { big: "425+", small: "Luxury villas" },
-  { big: "3 to 4.5", small: "BHK villas" },
-  { big: "41,000", small: "SFT clubhouse" },
+  { big: "~425", small: "Completed villas" },
+  { big: "3 to 4.5", small: "BHK configurations" },
+  { big: "Grand", small: "Clubhouse & pool" },
 ];
 const amenities = [
   {
@@ -216,16 +216,16 @@ function KavuriVillasPage() {
               A landmark address with room for every ambition.
             </h2>
             <p className="mt-6 font-prestige-body text-lg font-light leading-8 text-prestige-green">
-              Set across 50 acres at Immaguda, Maheshwaram, Kavuri Forest Nest brings together ~425
-              exclusive 3, 3.5, 4 &amp; 4.5 BHK villas ranging from 2,160 to 4,505 Sq. Ft. near
-              Srisailam Highway and ORR Exit 14.
+              Set across ~50 acres at Immaguda Village, Maheshwaram, Kavuri Forest Nest is a
+              completed gated community by Kavuri Hills Developers featuring ~425 villas in 3, 3.5,
+              4 &amp; 4.5 BHK configurations (2,160 to 4,505 Sq. Ft. super built-up area).
             </p>
             <div className="mt-10 grid gap-px overflow-hidden rounded-sm border border-prestige-gold/20 bg-prestige-gold/20 sm:grid-cols-2">
               {[
-                ["Project Area", "50 Acres · 425+ Villas"],
+                ["Total Area", "50 Acres"],
+                ["Total Villas", "~425 Completed Villas"],
                 ["Configurations", "3, 3.5, 4 & 4.5 BHK"],
-                ["Built-Up Area", "2,160 – 4,505 Sq. Ft."],
-                ["RERA No.", "P02400000545 (Completed)"],
+                ["Super Built-Up Area", "2,160 – 4,505 Sq. Ft."],
               ].map(([title, value]) => (
                 <div
                   className="bg-prestige-cream p-6 text-center sm:text-left transition-colors hover:bg-white"
@@ -261,14 +261,14 @@ function KavuriVillasPage() {
 
           <div className="grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              "50 Acres Forest-Side Villa Community",
-              "~425 Luxury 3, 3.5, 4 & 4.5 BHK Villas",
-              "Plot Sizes: 220 – 400+ Sq. Yards",
-              "Built-up Area: 2,160 – 4,505 Sq. Ft.",
-              "Grand 41,000 Sq. Ft. Clubhouse",
-              "Swimming Pool, Tennis & Mini Theatre",
-              "Adjacent to Immaguda & ORR Exit 14",
-              "HMDA & RERA Approved (P02400000545)",
+              "50 Acres Completed Gated Villa Community",
+              "~425 Villas in 3, 3.5, 4 & 4.5 BHK",
+              "Super Built-up Area: 2,160 – 4,505 Sq. Ft.",
+              "Grand Clubhouse, Pool & Gymnasium",
+              "Tennis, Basketball & Jogging Track",
+              "Mini Theatre, Spa, Salon & Restaurant",
+              "100% Vastu Compliant & 24/7 Security",
+              "Immaguda Village, Maheshwaram (Exit 14)",
             ].map((item, i) => (
               <div key={i} className="ios-liquid-card flex items-start gap-4 rounded-2xl p-6">
                 <CheckCircle2 className="h-6 w-6 shrink-0 text-brand-orange" />
@@ -283,13 +283,13 @@ function KavuriVillasPage() {
               <div className="relative grid gap-8 sm:grid-cols-2">
                 <div className="text-center sm:text-left">
                   <p className="flex items-center justify-center sm:justify-start gap-2 text-sm font-bold uppercase tracking-widest text-brand-orange">
-                    <Wallet className="h-5 w-5" /> Indicative Pricing
+                    <Wallet className="h-5 w-5" /> Status &amp; Pricing
                   </p>
                   <p className="mt-3 font-display text-4xl font-extrabold text-white sm:text-5xl">
-                    ₹2.00 Cr+
+                    On Request
                   </p>
                   <p className="mt-2 text-sm text-white/60 font-medium uppercase tracking-wider">
-                    Resale / Base ~₹6,200+ / Sq.Ft.
+                    Completed · Enquire for Resale Units
                   </p>
                 </div>
                 <div className="sm:border-l sm:border-white/10 sm:pl-8 text-center sm:text-left">
@@ -300,7 +300,7 @@ function KavuriVillasPage() {
                     2,160 – 4,505 Sq.Ft.
                   </p>
                   <p className="mt-2 text-sm text-white/60 font-medium uppercase tracking-wider">
-                    3, 3.5, 4 &amp; 4.5 BHK · HMDA Approved
+                    3, 3.5, 4 &amp; 4.5 BHK · Clear Title
                   </p>
                 </div>
               </div>
@@ -314,7 +314,7 @@ function KavuriVillasPage() {
           <div className="max-w-3xl mx-auto text-center">
             <p className="eyebrow text-brand-orange">Everyday, elevated</p>
             <h2 className="mt-4 font-display text-4xl font-extrabold sm:text-5xl lg:text-6xl text-white">
-              A 41,000 SFT clubhouse
+              A grand clubhouse
               <br />
               at the heart of it all.
             </h2>
