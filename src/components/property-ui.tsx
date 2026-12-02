@@ -10,15 +10,15 @@ import openPlots from "@/assets/open-plots.jpg";
 
 export const properties = [
   {
-    title: "Autumn Luxury Villas Maheshwaram",
-    location: "Thummaloor · ORR Exit 14",
+    title: "Autumn Villa",
+    location: "Thummaloor, Maheshwaram · ORR Exit 14",
     type: "3 & 4 BHK Villas",
     image: autumnVilla,
     href: "/projects/autumn-villas-maheshwaram" as const,
   },
   {
     title: "Anvay Avillas",
-    location: "Kongara Kalan",
+    location: "Kongara Kalan · ORR Exit 13",
     type: "3 & 4 BHK Villas",
     image:
       "https://housing-images.n7net.in/01c16c28/f1ae1b3dd6c98d33f953663d68cba202/v0/large/4_bhk_villa-for-sale-kongara_kalan_1-Hyderabad-outside_view.jpg",
@@ -26,43 +26,43 @@ export const properties = [
   },
   {
     title: "Constella Villas",
-    location: "Tukkuguda",
+    location: "Tukkuguda · ORR Exit 14",
     type: "4 & 5 BHK Courtyard Villas",
     image: "/projects/constella/image-1.webp",
     href: "/projects/constella-villas-tukkuguda" as const,
   },
   {
     title: "Vertex Florenza",
-    location: "Tukkuguda",
-    type: "4 & 5 BHK Villas",
+    location: "Tukkuguda · ORR Exit 14",
+    type: "4 & 5 BHK Triplex Villas",
     image:
       "https://vertexviva.com/blog/wp-content/uploads/2025/12/A-Villa-at-Apartment-Cost-Vertex-Florenza.png",
     href: "/projects/vertex-florenza-tukkuguda" as const,
   },
   {
     title: "Vertex Viva Calista",
-    location: "Tukkuguda",
-    type: "3, 4 & 5 BHK Villas",
+    location: "Tukkuguda · Srisailam Highway",
+    type: "4 & 5 BHK Courtyard Villas",
     image: "https://www.hyderabadprojects.com/uploads/project/1768385950_e41c3c4b434dc41bfbeb.png",
     href: "/projects/vertex-viva-calista-tukkuguda" as const,
   },
   {
     title: "Riddhi Laxman County",
-    location: "Tukkuguda",
-    type: "4 BHK Triplex",
+    location: "Tukkuguda, Mankhal · Maheshwaram",
+    type: "4 BHK Triplex Villas",
     image: "https://im.proptiger.com/1/3136686/6/laxman-county-elevation-129948866.jpeg",
     href: "/projects/riddhi-laxman-county-tukkuguda" as const,
   },
   {
     title: "Kavuri Hills Lemon Leaf",
-    location: "Mankhal",
-    type: "Plots",
+    location: "Mankhal, Tukkuguda · Maheshwaram",
+    type: "HMDA Open Plots",
     image: "https://is1-3.housingcdn.com/012c1500/83cdbaa3f25097acc8a7ad46a0c17007/v2/medium.jpeg",
     href: "/projects/kavuri-hills-lemon-leaf-tukkuguda" as const,
   },
   {
     title: "Kavuri Forest Nest",
-    location: "Immaguda",
+    location: "Immaguda, Tukkuguda · Maheshwaram",
     type: "3 to 4.5 BHK Villas",
     image:
       "https://res.cloudinary.com/jll-global-gdim/image/upload/t_ip-resi-v2-property-detail-web/IN/Horizon/Resi/Prod/JLL_Hyderabad_Kavuri%20Forest%20Nest_3706_EXT_2.png",

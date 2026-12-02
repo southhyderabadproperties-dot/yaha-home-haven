@@ -46,12 +46,13 @@ export const Route = createFileRoute("/projects/vertex-viva-calista-tukkuguda")(
       {
         name: "description",
         content:
-          "Explore Vertex Viva Calista at Maheshwaram, ORR Exit 14: 3, 4, & 5 BHK villas across Premium acres with a 30,000 SFT clubhouse.",
+          "Explore Vertex Viva Calista at Tukkuguda, Srisailam Highway: 4 & 5 BHK courtyard villas (226 & 280 Sq. Yards · 3,690–4,445 Sq. Ft.) across 10.67 acres with 2 clubhouses.",
       },
-      { property: "og:title", content: "Vertex Viva Calista €” Maheshwaram" },
+      { property: "og:title", content: "Vertex Viva Calista — Tukkuguda" },
       {
         property: "og:description",
-        content: "Exclusive premium duplex villas in South Hyderabad's Future City corridor.",
+        content:
+          "123 smart 4 & 5 BHK courtyard villas across 10.67 acres in Tukkuguda, part of a 350+ acre integrated development.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -61,10 +62,10 @@ export const Route = createFileRoute("/projects/vertex-viva-calista-tukkuguda")(
 });
 
 const facts = [
-  { big: "10.6", small: "Acres" },
+  { big: "10.67", small: "Acres" },
   { big: "123", small: "Exclusive units" },
-  { big: "3 & 4", small: "BHK duplex villas" },
-  { big: "30,000", small: "SFT clubhouse" },
+  { big: "4 & 5", small: "BHK courtyard villas" },
+  { big: "2", small: "Premium clubhouses" },
 ];
 const amenities = [
   {
@@ -168,8 +169,8 @@ function VertexVillasPage() {
               Viva Calista
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-8 text-primary-foreground/75">
-              A private world of expansive duplex villas, crafted for the future of South Hyderabad
-              living.
+              Smart luxury 4 &amp; 5 BHK courtyard cluster villas in Tukkuguda, part of a 350+ acre
+              integrated plotted development near ORR Exit 14.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild variant="orange" size="lg">
@@ -207,16 +208,16 @@ function VertexVillasPage() {
               A landmark address with room for every ambition.
             </h2>
             <p className="mt-6 font-prestige-body text-lg font-light leading-8 text-prestige-green">
-              Set across 10.6 acres at Tukkuguda, Vertex Viva Calista brings together 123 exclusive
-              premium units with the convenience of ORR Exit 14 and the promise of the Future City
-              corridor.
+              Set across 10.67 acres (Calista North &amp; South) at Tukkuguda, Vertex Viva Calista
+              brings together 123 exclusive 4 &amp; 5 BHK courtyard villas on 226 &amp; 280 Sq. Yard
+              plots, just 3 minutes from the ORR.
             </p>
             <div className="mt-10 grid gap-px overflow-hidden rounded-sm border border-prestige-gold/20 bg-prestige-gold/20 sm:grid-cols-2">
               {[
-                ["3 BHK", "3,035 Sq.ft."],
-                ["4 BHK", "4,035 Sq.ft."],
-                ["Plot sizes", "267 & 300 Sq. Yards"],
-                ["Largest plot", "400 Sq. Yards"],
+                ["226 Sq. Yards (East)", "3,690 Sq. Ft."],
+                ["226 Sq. Yards (West)", "3,725 Sq. Ft."],
+                ["280 Sq. Yards (West)", "4,310 Sq. Ft."],
+                ["280 Sq. Yards (East)", "4,445 Sq. Ft."],
               ].map(([title, value]) => (
                 <div
                   className="bg-prestige-cream p-6 text-center sm:text-left transition-colors hover:bg-white"
@@ -252,14 +253,14 @@ function VertexVillasPage() {
 
           <div className="grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              "Premium Acres Premium Villa Community",
-              "Only Exclusive Exclusive Villas",
-              "Plot Sizes: 220–550+ Sq. Yards",
-              "Built-up Area: 2,640–5,500+ Sq. Ft.",
-              "30,000 Sq. Ft. Clubhouse",
-              "25+ Lifestyle Amenities",
-              "Spacious & Premium Villa Designs",
-              "Bank Loan Assistance",
+              "10.67 Acres Across North & South Phases",
+              "123 Exclusive 4 & 5 BHK Courtyard Villas",
+              "Plot Sizes: 226 & 280 Sq. Yards",
+              "Built-up Area: 3,690 – 4,445 Sq. Ft.",
+              "2 Premium Clubhouses & 30+ Amenities",
+              "Part of 350+ Acre Integrated Development",
+              "3 Mins to ORR · 5 Mins to RGIA Airport",
+              "RERA (P02400010884 & P02400010887)",
             ].map((item, i) => (
               <div key={i} className="ios-liquid-card flex items-start gap-4 rounded-2xl p-6">
                 <CheckCircle2 className="h-6 w-6 shrink-0 text-brand-orange" />
@@ -282,13 +283,13 @@ function VertexVillasPage() {
                 </div>
                 <div className="sm:border-l sm:border-white/10 sm:pl-8 text-center sm:text-left">
                   <p className="flex items-center justify-center sm:justify-start gap-2 text-sm font-bold uppercase tracking-widest text-brand-orange">
-                    <Maximize className="h-5 w-5" /> Villa Sizes
+                    <Maximize className="h-5 w-5" /> Built-Up Area
                   </p>
                   <p className="mt-3 font-display text-4xl font-extrabold text-white sm:text-5xl">
-                    3,035 – 4,035 Sq.Ft.
+                    3,690 – 4,445 Sq.Ft.
                   </p>
                   <p className="mt-2 text-sm text-white/60 font-medium uppercase tracking-wider">
-                    *Approximate
+                    Plots: 226 &amp; 280 Sq. Yards · 4 &amp; 5 BHK
                   </p>
                 </div>
               </div>
@@ -302,9 +303,9 @@ function VertexVillasPage() {
           <div className="max-w-3xl mx-auto text-center">
             <p className="eyebrow text-brand-orange">Everyday, elevated</p>
             <h2 className="mt-4 font-display text-4xl font-extrabold sm:text-5xl lg:text-6xl text-white">
-              A 30,000 SFT clubhouse
+              2 Premium Clubhouses
               <br />
-              at the heart of it all.
+              &amp; 30+ curated amenities.
             </h2>
             <p className="mt-6 text-lg text-primary-foreground/70">
               Experience world-class amenities designed to bring resort-style luxury to your daily

@@ -46,12 +46,13 @@ export const Route = createFileRoute("/projects/vertex-florenza-tukkuguda")({
       {
         name: "description",
         content:
-          "Explore Vertex Florenza at Maheshwaram, ORR Exit 14: 4 & 5 BHK luxury villas across Premium acres with a 30,000 SFT clubhouse.",
+          "Explore Vertex Florenza at Tukkuguda, near ORR Exit 14: 4 & 5 BHK luxury triplex villas across 16.5 acres (355 & 468 Sq. Yards, 5,353–6,873 Sq. Ft.).",
       },
-      { property: "og:title", content: "Vertex Florenza €” Maheshwaram" },
+      { property: "og:title", content: "Vertex Florenza — Tukkuguda" },
       {
         property: "og:description",
-        content: "Exclusive premium duplex villas in South Hyderabad's Future City corridor.",
+        content:
+          "105 exclusive 4 & 5 BHK triplex villas across 16.5 acres at Tukkuguda, starting from ₹6.3 Cr.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -63,8 +64,8 @@ export const Route = createFileRoute("/projects/vertex-florenza-tukkuguda")({
 const facts = [
   { big: "16.5", small: "Acres" },
   { big: "105", small: "Exclusive units" },
-  { big: "3 & 4", small: "BHK duplex villas" },
-  { big: "30,000", small: "SFT clubhouse" },
+  { big: "4 & 5", small: "BHK triplex villas" },
+  { big: "30,000+", small: "SFT clubhouse" },
 ];
 const amenities = [
   {
@@ -168,8 +169,8 @@ function VertexVillasPage() {
               Florenza
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-8 text-primary-foreground/75">
-              A private world of expansive duplex villas, crafted for the future of South Hyderabad
-              living.
+              A private world of expansive 4 &amp; 5 BHK triplex villas across 16.5 acres, crafted
+              for South Hyderabad living.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild variant="orange" size="lg">
@@ -207,16 +208,16 @@ function VertexVillasPage() {
               A landmark address with room for every ambition.
             </h2>
             <p className="mt-6 font-prestige-body text-lg font-light leading-8 text-prestige-green">
-              Set across 16.5 acres at Tukkuguda, Vertex Florenza brings together 105 exclusive
-              premium units with the convenience of ORR Exit 14 and the promise of the Future City
-              corridor.
+              Set across 16.5 acres at Tukkuguda, Vertex Florenza brings together 105 exclusive 4
+              &amp; 5 BHK triplex villas across 355 &amp; 468 Sq. Yards just 3 minutes from ORR Exit
+              14.
             </p>
             <div className="mt-10 grid gap-px overflow-hidden rounded-sm border border-prestige-gold/20 bg-prestige-gold/20 sm:grid-cols-2">
               {[
-                ["3 BHK", "3,035 Sq.ft."],
-                ["4 BHK", "4,035 Sq.ft."],
-                ["Plot sizes", "267 & 300 Sq. Yards"],
-                ["Largest plot", "400 Sq. Yards"],
+                ["355 Sq. Yards (West / East)", "5,353 – 5,402 Sq. Ft."],
+                ["468 Sq. Yards (West / East)", "6,572 – 6,873 Sq. Ft."],
+                ["Configurations", "4 & 5 BHK Triplex Villas"],
+                ["Starting Price", "₹6.30 Cr onwards"],
               ].map(([title, value]) => (
                 <div
                   className="bg-prestige-cream p-6 text-center sm:text-left transition-colors hover:bg-white"
@@ -252,14 +253,14 @@ function VertexVillasPage() {
 
           <div className="grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              "Premium Acres Premium Villa Community",
-              "Only Exclusive Exclusive Villas",
-              "Plot Sizes: 220–550+ Sq. Yards",
-              "Built-up Area: 2,640–5,500+ Sq. Ft.",
-              "30,000 Sq. Ft. Clubhouse",
-              "25+ Lifestyle Amenities",
-              "Spacious & Premium Villa Designs",
-              "Bank Loan Assistance",
+              "16.5 Acres Luxury Villa Community",
+              "105 Exclusive 4 & 5 BHK Triplex Villas",
+              "Plot Sizes: 355 & 468 Sq. Yards",
+              "Built-up Area: 5,353 – 6,873 Sq. Ft.",
+              "30,000+ Sq. Ft. Clubhouse",
+              "3 Mins to ORR · 5 Mins to RGI Airport",
+              "East & West Facing Luxury Plans",
+              "TS RERA Approved (P02400009023)",
             ].map((item, i) => (
               <div key={i} className="ios-liquid-card flex items-start gap-4 rounded-2xl p-6">
                 <CheckCircle2 className="h-6 w-6 shrink-0 text-brand-orange" />
@@ -277,18 +278,18 @@ function VertexVillasPage() {
                     <Wallet className="h-5 w-5" /> Starting Price
                   </p>
                   <p className="mt-3 font-display text-4xl font-extrabold text-white sm:text-5xl">
-                    ₹6.3 Cr
+                    ₹6.3 Cr*
                   </p>
                 </div>
                 <div className="sm:border-l sm:border-white/10 sm:pl-8 text-center sm:text-left">
                   <p className="flex items-center justify-center sm:justify-start gap-2 text-sm font-bold uppercase tracking-widest text-brand-orange">
-                    <Maximize className="h-5 w-5" /> Villa Sizes
+                    <Maximize className="h-5 w-5" /> Built-Up Area
                   </p>
                   <p className="mt-3 font-display text-4xl font-extrabold text-white sm:text-5xl">
-                    5,000 – 6,873 Sq.Ft.
+                    5,353 – 6,873 Sq.Ft.
                   </p>
                   <p className="mt-2 text-sm text-white/60 font-medium uppercase tracking-wider">
-                    Premium Layout
+                    Plots: 355 &amp; 468 Sq. Yards · 4 &amp; 5 BHK
                   </p>
                 </div>
               </div>

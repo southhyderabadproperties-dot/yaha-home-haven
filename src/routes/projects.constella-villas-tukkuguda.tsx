@@ -92,10 +92,10 @@ function GallerySlideshow() {
 }
 
 const facts = [
-  { small: "Location", large: "Tukkuguda", desc: "1 min from Nehru ORR Exit 14" },
-  { small: "Land area", large: "27 Acres", desc: "Premium gated community" },
-  { small: "Configuration", large: "4 & 5 BHK", desc: "Courtyard Villas" },
-  { small: "Status", large: "Pre-launch", desc: "Enquire for availability" },
+  { small: "Land area", large: "27 Acres", desc: "Zoning-protected gated enclave" },
+  { small: "Total Villas", large: "183 Units", desc: "4 & 5 BHK Courtyard Villas" },
+  { small: "Plot Sizes", large: "220–342", desc: "Sq. Yards · 3,400–5,200 Sq. Ft." },
+  { small: "Clubhouse", large: "25,000", desc: "Sq. Ft. Designer Clubhouse" },
 ];
 
 function FactCard({ fact }: { fact: { small: string; large: string; desc: string } }) {
@@ -188,10 +188,10 @@ function ConstellaVillasPage() {
             </p>
             <div className="mt-10 grid gap-px overflow-hidden rounded-sm border border-prestige-gold/20 bg-prestige-gold/20 sm:grid-cols-2">
               {[
-                ["Area", "27 Acres"],
-                ["Villas", "4 & 5 BHK Courtyard"],
-                ["Location", "Tukkuguda"],
-                ["Starting Price", "₹4.88 Cr"],
+                ["220 Sq. Yards", "3,400 Sq. Ft. Built-Up"],
+                ["270 Sq. Yards", "4,250 Sq. Ft. Built-Up"],
+                ["300 Sq. Yards", "4,600 Sq. Ft. Built-Up"],
+                ["342 Sq. Yards", "5,200 Sq. Ft. Built-Up"],
               ].map(([title, value]) => (
                 <div
                   className="bg-prestige-cream p-6 text-center sm:text-left transition-colors hover:bg-white"
@@ -227,14 +227,14 @@ function ConstellaVillasPage() {
 
           <div className="grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              "27-Acre Award Winning Masterplan",
-              "Ultra Luxury G+2 Courtyard Villas",
-              "Expansive Landscape Oriented Villas",
-              "70% Open Green Cover",
-              "Height-restricted Low-rise Skyline",
-              "25,000+ Sq. Ft. Clubhouse",
-              "120 ft HMDA Master Plan Approach",
-              "Just 1 min from Nehru ORR Exit 14",
+              "27-Acre Zoning-Protected Community",
+              "183 Ultra-Luxury G+2 Courtyard Villas",
+              "Plot Sizes: 220, 270, 300 & 342 Sq. Yards",
+              "Built-up Area: 3,400 – 5,200 Sq. Ft.",
+              "60% Open Landscaped Greens",
+              "25,000 Sq. Ft. Designer Clubhouse",
+              "80% Garden-Facing Villas (15 Gardens)",
+              "RERA Approved (P02400005412)",
             ].map((item, i) => (
               <div key={i} className="ios-liquid-card flex items-start gap-4 rounded-2xl p-6">
                 <CheckCircle2 className="h-6 w-6 shrink-0 text-brand-orange" />
@@ -257,13 +257,13 @@ function ConstellaVillasPage() {
                 </div>
                 <div className="sm:border-l sm:border-white/10 sm:pl-8 text-center sm:text-left">
                   <p className="flex items-center justify-center sm:justify-start gap-2 text-sm font-bold uppercase tracking-widest text-brand-orange">
-                    <Maximize className="h-5 w-5" /> Villa Layout
+                    <Maximize className="h-5 w-5" /> Built-Up Area
                   </p>
                   <p className="mt-3 font-display text-4xl font-extrabold text-white sm:text-5xl">
-                    4 & 5 BHK
+                    3,400 – 5,200 Sq.Ft.
                   </p>
                   <p className="mt-2 text-sm text-white/60 font-medium uppercase tracking-wider">
-                    Courtyard Villas
+                    Plots: 220 – 342 Sq. Yards · 4 &amp; 5 BHK
                   </p>
                 </div>
               </div>

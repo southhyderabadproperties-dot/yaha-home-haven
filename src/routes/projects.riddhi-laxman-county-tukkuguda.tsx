@@ -46,12 +46,13 @@ export const Route = createFileRoute("/projects/riddhi-laxman-county-tukkuguda")
       {
         name: "description",
         content:
-          "Explore Riddhi Laxman County at Maheshwaram, ORR Exit 14: 4 BHK triplex villas across Premium acres with a 30,000 SFT clubhouse.",
+          "Explore Riddhi Laxman County at Tukkuguda, Maheshwaram: 58 ready-to-move 4 BHK triplex villas across 6.25 acres (259–331 Sq. Yards · 3,516–4,635 Sq. Ft.).",
       },
-      { property: "og:title", content: "Riddhi Laxman County €” Maheshwaram" },
+      { property: "og:title", content: "Riddhi Laxman County — Tukkuguda, Maheshwaram" },
       {
         property: "og:description",
-        content: "Exclusive premium duplex villas in South Hyderabad's Future City corridor.",
+        content:
+          "58 exclusive 4 BHK triplex villas across 6.25 acres in Tukkuguda, Maheshwaram starting from ₹4.75 Cr.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -62,9 +63,9 @@ export const Route = createFileRoute("/projects/riddhi-laxman-county-tukkuguda")
 
 const facts = [
   { big: "6.25", small: "Acres" },
-  { big: "58", small: "Exclusive units" },
-  { big: "3 & 4", small: "BHK duplex villas" },
-  { big: "30,000", small: "SFT clubhouse" },
+  { big: "58", small: "Exclusive villas" },
+  { big: "4 BHK", small: "Triplex villas" },
+  { big: "4-Floor", small: "Clubhouse" },
 ];
 const amenities = [
   {
@@ -169,8 +170,7 @@ function RiddhiVillasPage() {
               Laxman County
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-8 text-primary-foreground/75">
-              A private world of expansive duplex villas, crafted for the future of South Hyderabad
-              living.
+              Ready-to-move 4 BHK triplex villas nested within the ORR at Tukkuguda, Maheshwaram.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild variant="orange" size="lg">
@@ -208,16 +208,16 @@ function RiddhiVillasPage() {
               A landmark address with room for every ambition.
             </h2>
             <p className="mt-6 font-prestige-body text-lg font-light leading-8 text-prestige-green">
-              Set across 6.25 acres at Tukkuguda, Riddhi Laxman County brings together 58 exclusive
-              premium units with the convenience of ORR Exit 14 and the promise of the Future City
-              corridor.
+              Set across 6.25 acres at Tukkuguda, Maheshwaram, Riddhi Laxman County brings together
+              58 ready-to-move 4 BHK triplex villas across 259–331 Sq. Yards (307 Sq. Yards
+              standard) right inside the ORR.
             </p>
             <div className="mt-10 grid gap-px overflow-hidden rounded-sm border border-prestige-gold/20 bg-prestige-gold/20 sm:grid-cols-2">
               {[
-                ["3 BHK", "3,035 Sq.ft."],
-                ["4 BHK", "4,035 Sq.ft."],
-                ["Plot sizes", "267 & 300 Sq. Yards"],
-                ["Largest plot", "400 Sq. Yards"],
+                ["Plot Sizes", "259 – 331 Sq. Yards"],
+                ["Standard Plot", "307 Sq. Yards"],
+                ["Built-Up Area", "3,516 – 4,635 Sq. Ft."],
+                ["Villa Price", "₹4.75 Cr – ₹5.00 Cr"],
               ].map(([title, value]) => (
                 <div
                   className="bg-prestige-cream p-6 text-center sm:text-left transition-colors hover:bg-white"
@@ -253,14 +253,14 @@ function RiddhiVillasPage() {
 
           <div className="grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              "Premium Acres Premium Villa Community",
-              "Only Exclusive Exclusive Villas",
-              "Plot Sizes: 220–550+ Sq. Yards",
-              "Built-up Area: 2,640–5,500+ Sq. Ft.",
-              "30,000 Sq. Ft. Clubhouse",
-              "25+ Lifestyle Amenities",
-              "Spacious & Premium Villa Designs",
-              "Bank Loan Assistance",
+              "6.25 Acres Gated Villa Community",
+              "58 Ready-to-Move 4 BHK Triplex Villas",
+              "Plot Sizes: 259 – 331 Sq. Yards (307 Std.)",
+              "Built-up Area: 3,516 – 4,635 Sq. Ft.",
+              "4-Floor Grand Clubhouse",
+              "East & West Facing Triplex Plans",
+              "3 Mins to Srisailam Hwy · 10 Mins to RGIA",
+              "HMDA & RERA Approved (P02400003563)",
             ].map((item, i) => (
               <div key={i} className="ios-liquid-card flex items-start gap-4 rounded-2xl p-6">
                 <CheckCircle2 className="h-6 w-6 shrink-0 text-brand-orange" />
@@ -275,10 +275,10 @@ function RiddhiVillasPage() {
               <div className="relative grid gap-8 sm:grid-cols-2">
                 <div className="text-center sm:text-left">
                   <p className="flex items-center justify-center sm:justify-start gap-2 text-sm font-bold uppercase tracking-widest text-brand-orange">
-                    <Wallet className="h-5 w-5" /> Starting Price
+                    <Wallet className="h-5 w-5" /> Villa Price
                   </p>
                   <p className="mt-3 font-display text-4xl font-extrabold text-white sm:text-5xl">
-                    ₹3.62 Cr
+                    ₹4.75 – ₹5 Cr
                   </p>
                 </div>
                 <div className="sm:border-l sm:border-white/10 sm:pl-8 text-center sm:text-left">
@@ -289,7 +289,7 @@ function RiddhiVillasPage() {
                     3,516 – 4,635 Sq.Ft.
                   </p>
                   <p className="mt-2 text-sm text-white/60 font-medium uppercase tracking-wider">
-                    HMDA Approved
+                    Standard: 4,524 Sq.Ft. · HMDA Approved
                   </p>
                 </div>
               </div>
@@ -303,7 +303,7 @@ function RiddhiVillasPage() {
           <div className="max-w-3xl mx-auto text-center">
             <p className="eyebrow text-brand-orange">Everyday, elevated</p>
             <h2 className="mt-4 font-display text-4xl font-extrabold sm:text-5xl lg:text-6xl text-white">
-              A 30,000 SFT clubhouse
+              A 4-Floor clubhouse
               <br />
               at the heart of it all.
             </h2>

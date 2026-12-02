@@ -46,12 +46,12 @@ export const Route = createFileRoute("/projects/autumn-villas-maheshwaram")({
       {
         name: "description",
         content:
-          "Explore Autumn Villa at Maheshwaram — ORR Exit 14: 3 & 4 BHK duplex villas across 23 acres with a 30,000 SFT clubhouse.",
+          "Explore Autumn Villa at Thummalur, Maheshwaram — ORR Exit 14: 3 & 4 BHK duplex villas (267, 300 & 400 Sq. Yards · 3,035–4,305 Sq. Ft.) across 23 acres starting from ₹1.50 Cr*.",
       },
-      { property: "og:title", content: "Autumn Villa — Maheshwaram" },
+      { property: "og:title", content: "Autumn Villa — Thummalur, Maheshwaram" },
       {
         property: "og:description",
-        content: "182 premium duplex villas in South Hyderabad's Future City corridor.",
+        content: "182 exclusive 3 & 4 BHK duplex villas across 23 acres in South Hyderabad.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -64,7 +64,7 @@ const facts = [
   { big: "23", small: "Acres" },
   { big: "182", small: "Exclusive units" },
   { big: "3 & 4", small: "BHK duplex villas" },
-  { big: "30,000", small: "SFT clubhouse" },
+  { big: "30,000+", small: "SFT clubhouse" },
 ];
 const amenities = [
   {
@@ -200,15 +200,16 @@ function AutumnVillasPage() {
               A landmark address with room for every ambition.
             </h2>
             <p className="mt-6 font-prestige-body text-lg font-light leading-8 text-prestige-green">
-              Set across 23 acres at Maheshwaram, Autumn brings together 182 exclusive premium units
-              with the convenience of ORR Exit 14 and the promise of the Future City corridor.
+              Set across 23 acres at Thummalur, Maheshwaram, Autumn brings together 182 exclusive 3
+              &amp; 4 BHK duplex villas across 267, 300 &amp; 400 Sq. Yards near ORR Exit 14 and the
+              Future City corridor.
             </p>
             <div className="mt-10 grid gap-px overflow-hidden rounded-sm border border-prestige-gold/20 bg-prestige-gold/20 sm:grid-cols-2">
               {[
-                ["3 BHK", "3,035 Sq.ft."],
-                ["4 BHK", "4,035 Sq.ft."],
-                ["Plot sizes", "267 & 300 Sq. Yards"],
-                ["Largest plot", "400 Sq. Yards"],
+                ["267 Sq. Yards (The Arbour)", "3,035 – 3,125 Sq.Ft."],
+                ["300 Sq. Yards (The Grove)", "3,505 – 3,611 Sq.Ft."],
+                ["400 Sq. Yards (The Canopy)", "3,975 – 4,305 Sq.Ft."],
+                ["Starting Base Price", "₹1.50 Cr* (₹1.80 Cr All-in)"],
               ].map(([title, value]) => (
                 <div
                   className="bg-prestige-cream p-6 text-center sm:text-left transition-colors hover:bg-white"
@@ -244,14 +245,14 @@ function AutumnVillasPage() {
 
           <div className="grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              "23 Acres Premium Villa Community",
-              "Only 182 Exclusive Villas",
-              "Plot Sizes: 220–550+ Sq. Yards",
-              "Built-up Area: 2,640–5,500+ Sq. Ft.",
-              "30,000 Sq. Ft. Clubhouse",
-              "25+ Lifestyle Amenities",
-              "Spacious & Premium Villa Designs",
-              "Bank Loan Assistance",
+              "23 Acres Gated Villa Community",
+              "182 Exclusive 3 & 4 BHK Duplex Villas",
+              "Plot Sizes: 267, 300 & 400 Sq. Yards",
+              "Built-up Area: 3,035 – 4,305 Sq. Ft.",
+              "30,000+ Sq. Ft. Clubhouse",
+              "28 Indoor & Outdoor Amenities",
+              "East & West Facing Villa Plans",
+              "Bank Loan Approved (SBI, BOI, LIC HFL)",
             ].map((item, i) => (
               <div key={i} className="ios-liquid-card flex items-start gap-4 rounded-2xl p-6">
                 <CheckCircle2 className="h-6 w-6 shrink-0 text-brand-orange" />
@@ -266,10 +267,13 @@ function AutumnVillasPage() {
               <div className="relative grid gap-8 sm:grid-cols-2">
                 <div className="text-center sm:text-left">
                   <p className="flex items-center justify-center sm:justify-start gap-2 text-sm font-bold uppercase tracking-widest text-brand-orange">
-                    <Wallet className="h-5 w-5" /> Starting Price
+                    <Wallet className="h-5 w-5" /> Starting Base Price
                   </p>
                   <p className="mt-3 font-display text-4xl font-extrabold text-white sm:text-5xl">
-                    ₹1.85 Cr
+                    ₹1.50 Cr*
+                  </p>
+                  <p className="mt-2 text-sm text-white/60 font-medium uppercase tracking-wider">
+                    All-in ₹1.80 Cr – ₹2.80 Cr
                   </p>
                 </div>
                 <div className="sm:border-l sm:border-white/10 sm:pl-8 text-center sm:text-left">

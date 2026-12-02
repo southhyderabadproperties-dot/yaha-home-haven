@@ -50,12 +50,13 @@ export const Route = createFileRoute("/projects/kavuri-hills-lemon-leaf-tukkugud
       {
         name: "description",
         content:
-          "Explore Kavuri's Lemon Leaf at Maheshwaram, ORR Exit 14: Plots across Premium acres with premium infrastructure.",
+          "Explore Kavuri's Lemon Leaf at Mankhal, Maheshwaram: 208 HMDA-approved residential open plots (197–1,300 Sq. Yards) across 20 acres near ORR Exit 14.",
       },
-      { property: "og:title", content: "Kavuri's Lemon Leaf €” Maheshwaram" },
+      { property: "og:title", content: "Kavuri's Lemon Leaf — Mankhal, Maheshwaram" },
       {
         property: "og:description",
-        content: "Exclusive premium plots in South Hyderabad's Future City corridor.",
+        content:
+          "208 HMDA-approved residential open plots across 20 acres in Mankhal, Maheshwaram.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -183,16 +184,16 @@ function KavuriVillasPage() {
               A landmark address with room for every ambition.
             </h2>
             <p className="mt-6 font-prestige-body text-lg font-light leading-8 text-prestige-green">
-              Set across 20 acres at Mankhal, Kavuri's Lemon Leaf brings together 208 exclusive
-              premium units with the convenience of ORR Exit 14 and the promise of the Future City
-              corridor.
+              Set across 20 acres at Mankhal, Maheshwaram, Kavuri&apos;s Lemon Leaf brings together
+              208 HMDA-approved residential plots ranging from 197 to 1,300 Sq. Yards near ORR Exit
+              14 and the upcoming Regional Ring Road.
             </p>
             <div className="mt-10 grid gap-px overflow-hidden rounded-sm border border-prestige-gold/20 bg-prestige-gold/20 sm:grid-cols-2">
               {[
-                ["3 BHK", "3,035 Sq.ft."],
-                ["4 BHK", "4,035 Sq.ft."],
-                ["Plot sizes", "267 & 300 Sq. Yards"],
-                ["Largest plot", "400 Sq. Yards"],
+                ["Project Area", "20 Acres"],
+                ["Total Units", "208 Open Plots"],
+                ["Plot Sizes", "197 – 1,300 Sq. Yards"],
+                ["HMDA Approval", "204809/LO/Plg/HMDA/2015"],
               ].map(([title, value]) => (
                 <div
                   className="bg-prestige-cream p-6 text-center sm:text-left transition-colors hover:bg-white"
@@ -228,14 +229,14 @@ function KavuriVillasPage() {
 
           <div className="grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              "20 Acres Premium Open Plot Layout",
-              "208 Exclusive Open Plots",
-              "Plot Sizes: 220–550+ Sq. Yards",
-              "Built-up Area: 2,640–5,500+ Sq. Ft.",
-              "Avenue Plantation",
-              "25+ Lifestyle Amenities",
-              "Clear Title & HMDA Approved Layout",
-              "Bank Loan Assistance",
+              "20 Acres HMDA Approved Open Plot Layout",
+              "208 Exclusive Vaastu-Compliant Plots",
+              "Plot Sizes: 197 – 1,300 Sq. Yards",
+              "Permit: 204809/LO/Plg/HMDA/2015",
+              "24×7 Water Supply & Overhead Tank",
+              "Storm Water Drains & Rainwater Harvesting",
+              "Avenue Plantation & 24×7 Security",
+              "Near ORR Exit 14 & Upcoming RRR",
             ].map((item, i) => (
               <div key={i} className="ios-liquid-card flex items-start gap-4 rounded-2xl p-6">
                 <CheckCircle2 className="h-6 w-6 shrink-0 text-brand-orange" />
@@ -250,10 +251,13 @@ function KavuriVillasPage() {
               <div className="relative grid gap-8 sm:grid-cols-2">
                 <div className="text-center sm:text-left">
                   <p className="flex items-center justify-center sm:justify-start gap-2 text-sm font-bold uppercase tracking-widest text-brand-orange">
-                    <Wallet className="h-5 w-5" /> Starting Price
+                    <Wallet className="h-5 w-5" /> Base Entry Price
                   </p>
                   <p className="mt-3 font-display text-4xl font-extrabold text-white sm:text-5xl">
-                    ₹41.99 L
+                    ₹41.99 L*
+                  </p>
+                  <p className="mt-2 text-sm text-white/60 font-medium uppercase tracking-wider">
+                    Resale varies by plot size
                   </p>
                 </div>
                 <div className="sm:border-l sm:border-white/10 sm:pl-8 text-center sm:text-left">
