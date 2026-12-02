@@ -46,13 +46,13 @@ export const Route = createFileRoute("/projects/riddhi-laxman-county-tukkuguda")
       {
         name: "description",
         content:
-          "Explore Riddhi Laxman County at Tukkuguda, Maheshwaram: 58 ready-to-move 4 BHK triplex villas across 6.25 acres (259–331 Sq. Yards · 3,516–4,635 Sq. Ft.).",
+          "Explore Riddhi Laxman County at Tukkuguda, Maheshwaram: 58 ready-to-move 4 BHK triplex villas across 6.25 acres (307 Sq. Yards · 4,524 Sq. Ft. built-up area).",
       },
       { property: "og:title", content: "Riddhi Laxman County — Tukkuguda, Maheshwaram" },
       {
         property: "og:description",
         content:
-          "58 exclusive 4 BHK triplex villas across 6.25 acres in Tukkuguda, Maheshwaram starting from ₹4.75 Cr.",
+          "58 ready-to-move 4 BHK triplex villas across 6.25 acres in Tukkuguda, Maheshwaram (307 Sq. Yards · 4,524 Sq. Ft.) from ₹4.75 Cr – ₹5 Cr.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -208,16 +208,16 @@ function RiddhiVillasPage() {
               A landmark address with room for every ambition.
             </h2>
             <p className="mt-6 font-prestige-body text-lg font-light leading-8 text-prestige-green">
-              Set across 6.25 acres at Tukkuguda, Maheshwaram, Riddhi Laxman County brings together
-              58 ready-to-move 4 BHK triplex villas across 259–331 Sq. Yards (307 Sq. Yards
-              standard) right inside the ORR.
+              Set across 6.25 acres at Tukkuguda, Maheshwaram, Riddhi Laxman County offers 58
+              ready-to-move 4 BHK triplex villas (307 Sq. Yards · 4,524 Sq. Ft. built-up area) with
+              a 4-floor clubhouse right inside the ORR.
             </p>
             <div className="mt-10 grid gap-px overflow-hidden rounded-sm border border-prestige-gold/20 bg-prestige-gold/20 sm:grid-cols-2">
               {[
-                ["Plot Sizes", "259 – 331 Sq. Yards"],
-                ["Standard Plot", "307 Sq. Yards"],
-                ["Built-Up Area", "3,516 – 4,635 Sq. Ft."],
-                ["Villa Price", "₹4.75 Cr – ₹5.00 Cr"],
+                ["Plot Size Available", "307 Sq. Yards"],
+                ["Built-Up Area", "4,524 Sq. Ft."],
+                ["Project Area & Units", "6.25 Acres · 58 Villas"],
+                ["Villa Price", "₹4.75 Cr – ₹5 Cr"],
               ].map(([title, value]) => (
                 <div
                   className="bg-prestige-cream p-6 text-center sm:text-left transition-colors hover:bg-white"
@@ -253,14 +253,14 @@ function RiddhiVillasPage() {
 
           <div className="grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              "6.25 Acres Gated Villa Community",
+              "Total Project Area: 6.25 Acres (10.02% Open Space)",
               "58 Ready-to-Move 4 BHK Triplex Villas",
-              "Plot Sizes: 259 – 331 Sq. Yards (307 Std.)",
-              "Built-up Area: 3,516 – 4,635 Sq. Ft.",
-              "4-Floor Grand Clubhouse",
-              "East & West Facing Triplex Plans",
-              "3 Mins to Srisailam Hwy · 10 Mins to RGIA",
-              "HMDA & RERA Approved (P02400003563)",
+              "Plot Size Available: 307 Sq. Yards",
+              "Built-Up Area: 4,524 Sq. Ft.",
+              "Clubhouse Spanning 4 Floors",
+              "East & West Facing Villa Plans",
+              "3 Mins Srisailam Hwy · 10 Mins RGIA Airport",
+              "HMDA & RERA Approved Project",
             ].map((item, i) => (
               <div key={i} className="ios-liquid-card flex items-start gap-4 rounded-2xl p-6">
                 <CheckCircle2 className="h-6 w-6 shrink-0 text-brand-orange" />
@@ -283,13 +283,13 @@ function RiddhiVillasPage() {
                 </div>
                 <div className="sm:border-l sm:border-white/10 sm:pl-8 text-center sm:text-left">
                   <p className="flex items-center justify-center sm:justify-start gap-2 text-sm font-bold uppercase tracking-widest text-brand-orange">
-                    <Maximize className="h-5 w-5" /> Villa Sizes
+                    <Maximize className="h-5 w-5" /> Built-Up Area
                   </p>
                   <p className="mt-3 font-display text-4xl font-extrabold text-white sm:text-5xl">
-                    3,516 – 4,635 Sq.Ft.
+                    4,524 Sq.Ft.
                   </p>
                   <p className="mt-2 text-sm text-white/60 font-medium uppercase tracking-wider">
-                    Standard: 4,524 Sq.Ft. · HMDA Approved
+                    307 Sq. Yards Plot · HMDA &amp; RERA Approved
                   </p>
                 </div>
               </div>
