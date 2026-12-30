@@ -114,6 +114,7 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en">
       <head>
         {/* Google tag (gtag.js) */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NCG9TQ3P"></script>
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-59JDNBE9VB"></script>
         <script
           dangerouslySetInnerHTML={{
